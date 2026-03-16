@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Secure Surf</title>
+  <style>
+    body {
+      background-color: #121212;
+      color: #eee;
+      font-family: sans-serif;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 120px;
+      width: 250px;
+      margin: 0;
+    }
+    h2 {
+      margin: 0 0 10px 0;
+      font-size: 20px;
+      text-align: center;
+    }
+    .verdict {
+      font-size: 18px;
+      font-weight: bold;
+      text-align: center;
+    }
+    .safe {
+      color: #4caf50;
+    }
+    .malicious {
+      color: #f44336;
+    }
+  </style>
+</head>
+<body>
+  <h2>Secure Surf</h2>
+  <div id="verdict" class="verdict">Checking...</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
